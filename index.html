@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXAMEN</title>
+
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-dark text-white">
+
+    <div class="container">
+
+        <div class="container mt-5">
+        
+        <div class="row">
+            <div class="col-md-5">
+                <div class="card shadow">
+                    <div class="card-header bg-secondary text-white">
+                        <h1>Agregar Producto</h1>
+                    </div>
+                    <div class="card-body">
+                        <form id="form-lista">
+                            <div class="mb-3">
+                                <label class="form-label">Producto:</label>
+                                <select id="select_producto" class="form-select">
+                                    <option value="Cuaderno">Cuaderno</option>
+                                    <option value="Lapiz">Lapiz</option>
+                                    <option value="Mochila">Mochila</option>
+                                </select>
+                            </div>
+                            <button type="button" class="btn btn-success w-100" onclick="agregarALista()">
+                                Agregar producto
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="col-md-7">
+                <div class="card shadow">
+                    <div class="card-header bg-secondary text-white d-flex justify-content-between">
+                        <h1>PRODUCTOS</h1>
+                    </div>
+                    <div class="card-body">
+                        
+                        <ul class="list-group list-group-flush mb-3" id="lista_productos">
+                            <li class="list-group-item text-muted text-center">No hay productos</li>
+                        </ul>
+
+                        <div class="alert alert-info d-flex justify-content-between fw-bold">
+                            <span>TOTAL A PAGAR:</span>
+                            <span id="txt_total">$0.00</span>
+                        </div>
+                        
+                        <button type="button" class="btn btn-outline-success w-100 btn-sm" onclick="calcularTotal()">
+                            CALCULAR TOTAL
+                        </button>
+                    </div>
+                </div>
+            </div>
+    </div>
+    
+    
+
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/logica.js"></script>
+</body>
+</html>
